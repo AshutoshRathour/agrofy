@@ -1,0 +1,11 @@
+{
+  "name": "agrofy",
+  "version": "1.0.0",
+  "description": "Agricultural Supply Chain Traceability System",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:blockchain": "cd blockchain && npx hardhat node",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../blockchain && npm install"
+  }
+}
